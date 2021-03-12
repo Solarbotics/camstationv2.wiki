@@ -29,7 +29,8 @@ camstationv2.py - The first pass to recreate the functionality of __main__.py
 
 ## CAMERA - Camdata.py
 Successfully connects to and captures using the DSLR
-    * ToDo: Streamline the enumeration of cameras\
+
+    * ToDo: Streamline the enumeration of cameras
     * ToDo: Add CSI PiCamera interface for under-view
 
 ## SCALE - Test series
@@ -42,4 +43,7 @@ Working on recreating the __main__.py functionality using the "test" code. We've
 ## SCANNER - to do
 ## LOOKUP - to do
 
-
+## Next to do
+1. Well, if you wanna do a small task, go and integrate Picam into the camera module
+1. Bigger task - write/adapt the database lookup 
+1. Start figuring out the JSON data assembly and how you wanna record the information.
