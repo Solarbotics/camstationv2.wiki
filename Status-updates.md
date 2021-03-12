@@ -1,0 +1,30 @@
+# Outline
+Kevin's __main__.py does (in order as read thru the file):
+* Sets up each submodule, checking for errors, logging them
+* Starts up a webserver
+* Prepares USB conns (for scale)
+* _resources_dir_ - **No idea**
+* _get_cli_arguements_ - Prepares CLI invocation
+* _enumerate_images_ - Checks for existing images
+* _lookup_sku_ - Polls database for required SKU/Item data
+* _handler_hid_ - **No idea**
+* _handler_shutdown_ - Handles shutdowns gracefully
+* _capture_image_ - Captures images from specified cam to specified destination
+* _get_cameras_ - Enumerates the connected cameras
+* _get_scale_ - Enumerates the scale as connected
+* _tare_scale - self explanitory
+* _capture_weight_ - async lookup/display to webpage the active scale load
+* _record_ - create json string of sku, metadata, path, cameras, pool (**pool**?)
+
+## Camdata.py - CAMERA
+Successfully connects to and captures using the DSLR
+
+
+##test series - SCALE
+Working on recreating the __main__.py functionality using the "test" code:
+* testindex.html
+* testserver.py
+* testerialworker.py
+* testmain.js
+
+I have testindex reading and reporting back the scale data
