@@ -24,12 +24,11 @@ Kevin's __main__.py does (in order as read thru the file):
 
 
 ***
-
-## Camdata.py - CAMERA
+# By Dave:
+## CAMERA - Camdata.py
 Successfully connects to and captures using the DSLR
 
-
-##test series - SCALE
+## SCALE - Test series
 Working on recreating the __main__.py functionality using the "test" code:
 * testindex.html
 * testserver.py
