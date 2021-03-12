@@ -15,6 +15,15 @@ Kevin's __main__.py does (in order as read thru the file):
 * _tare_scale - self explanitory
 * _capture_weight_ - async lookup/display to webpage the active scale load
 * _record_ - create json string of sku, metadata, path, cameras, pool (**pool**?)
+* _Classes_ for:
+    * Broadcast Handler
+    * RecordHandler
+    * SearchHandler
+    * ScaleHandler
+    * RestartHandler
+
+
+***
 
 ## Camdata.py - CAMERA
 Successfully connects to and captures using the DSLR
