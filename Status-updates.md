@@ -25,14 +25,21 @@ Kevin's __main__.py does (in order as read thru the file):
 
 ***
 # By Dave:
+camstationv2.py - The first pass to recreate the functionality of __main__.py
+
 ## CAMERA - Camdata.py
 Successfully connects to and captures using the DSLR
+    * ToDo: Streamline the enumeration of cameras\
+    * ToDo: Add CSI PiCamera interface for under-view
 
 ## SCALE - Test series
-Working on recreating the __main__.py functionality using the "test" code:
+Working on recreating the __main__.py functionality using the "test" code. We've replaced the USB HID interface with a serial interface to the Sparkfun Openscale load-scale interface. I have testindex reading and reporting back the scale data when "testserver.py" is run
 * testindex.html
 * testserver.py
 * testerialworker.py
 * testmain.js
 
-I have testindex reading and reporting back the scale data
+## SCANNER - to do
+## LOOKUP - to do
+
+
